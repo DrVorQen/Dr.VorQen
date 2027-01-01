@@ -210,7 +210,7 @@ describe("what sendQuickReplies and sendList send (unchanged)", () => {
     assert.equal(calls.length, 1);
     assert.equal(calls[0].fn, "sendButtons");
     assert.equal(calls[0].jid, JID);
-    assert.deepEqual(calls[0].data, { text: "Pick", title: undefined, footer: "OpenWhatsappBot", buttons: yesNo });
+    assert.deepEqual(calls[0].data, { text: "Pick", title: undefined, footer: "DR.VORQEN", buttons: yesNo });
     assert.deepEqual(calls[0].options, {});
     assert.deepEqual(buttonRegistry.resolve(sent.key.id, "2"), "no", "the ids are recorded in display order");
   });
@@ -233,7 +233,7 @@ describe("what sendQuickReplies and sendList send (unchanged)", () => {
     assert.equal(calls[0].fn, "sendInteractiveMessage");
     assert.deepEqual(calls[0].content.interactiveButtons, buttons.buildList("Choose", sections, { buttonLabel: "Open" }).nativeButtons);
     assert.equal(calls[0].content.text, "Choose");
-    assert.equal(calls[0].content.footer, "OpenWhatsappBot");
+    assert.equal(calls[0].content.footer, "DR.VORQEN");
     assert.deepEqual(calls[0].options, { quoted: { key: { id: "Q" } } });
     assert.equal(buttonRegistry.resolve(sent.key.id, "3"), "big", "ids flattened section by section");
   });

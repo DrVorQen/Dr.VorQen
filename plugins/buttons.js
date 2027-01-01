@@ -29,7 +29,7 @@ const buttonRegistry = require("../lib/utils/buttonRegistry");
  */
 
 const MAX_BUTTONS_PER_MESSAGE = 3;
-const DEFAULT_FOOTER = "OpenWhatsappBot";
+const DEFAULT_FOOTER = "DR.VORQEN";
 
 function sendOptions(opts) {
   const options = {};

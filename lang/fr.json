@@ -1311,6 +1311,12 @@
       "target_private": "votre discussion privée",
       "target_jid": "la discussion {0}",
       "needs_android": "⚠️ Le bot est déclaré appareil web, et WhatsApp n'envoie les vues uniques qu'aux appareils Android : rien ne sera transféré. Dans le panel d'administration, passez Réglages > Avancé > Type d'appareil déclaré à WhatsApp sur android, puis refaites l'appairage (page Appairage)."
+    },
+    "ai": {
+      "desc": "Demander à DR.VORQEN AI (Gemini/OpenAI, avec mémoire)",
+      "example": "Usage : {0}ai <question>\nExemple : {0}ai Explique le phishing simplement\n{0}ai reset — effacer la mémoire",
+      "reset_done": "🖤 Mémoire de conversation effacée.",
+      "error": "La demande AI a échoué. Réessayez dans un instant."
     }
   },
   "extra": {

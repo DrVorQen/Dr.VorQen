@@ -112,7 +112,7 @@ async function sendGroupCard(message, target) {
       buttons,
       {
         title: getLang("plugins.level.title"),
-        footer: "OpenWhatsappBot",
+        footer: "DR.VORQEN",
         quoted: message.data,
         mentions,
       },

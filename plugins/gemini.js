@@ -16,8 +16,7 @@ const REQUEST_TIMEOUT_MS = 30000;
 const COOLDOWN_MS = 5000;
 // Gemini 2.5+ counts its thinking tokens in maxOutputTokens: leave room for them
 const MAX_OUTPUT_TOKENS = 2048;
-const SYSTEM_PROMPT =
-  "You are a helpful assistant integrated into a WhatsApp bot. Keep responses concise and friendly. Answer in the language of the user's message.";
+const { SYSTEM_PROMPT } = require("../lib/ai/persona");
 const BLOCK_REASONS = new Set([
   "SAFETY",
   "PROHIBITED_CONTENT",

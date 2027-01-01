@@ -30,7 +30,7 @@ function listOptions(message) {
   return {
     title: getLang("plugins.buttonmenu.title"),
     buttonLabel: getLang("plugins.buttons.open_menu"),
-    footer: "OpenWhatsappBot",
+    footer: "DR.VORQEN",
     quoted: message.data,
   };
 }

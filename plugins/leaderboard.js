@@ -76,7 +76,7 @@ async function showCategoryMenu(message) {
     {
       title: getLang("plugins.leaderboard.title"),
       buttonLabel: getLang("plugins.leaderboard.pick_button"),
-      footer: "OpenWhatsappBot",
+      footer: "DR.VORQEN",
       quoted: message.data,
     },
   );

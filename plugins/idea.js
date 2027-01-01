@@ -219,7 +219,7 @@ async function showMenu(message) {
       { id: "idea:list:0", text: getLang("plugins.idea.btn_list") },
       { id: "idea:top", text: getLang("plugins.idea.btn_top") },
     ],
-    buttonOptions(message, "OpenWhatsappBot"),
+    buttonOptions(message, "DR.VORQEN"),
   );
 }
 

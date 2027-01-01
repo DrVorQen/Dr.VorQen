@@ -232,7 +232,7 @@ describe("config.js in a fresh process", () => {
     assert.equal(out.MAX_UPLOAD, 230);
     assert.equal(out.LOG_LEVEL, "info");
     assert.equal(out.PREFIX, ".");
-    assert.equal(out.TIMEZONE, "UTC");
+    assert.equal(out.TIMEZONE, "Asia/Colombo"); // DR.VORQEN default timezone
     assert.equal(out.AUTO_RESPONDER_MIN_DELAY, 0, "0 is meaningful where the minimum is 0");
     assert.equal(out.WARN_LIMIT, 3);
     assert.deepEqual(Object.keys(out.__problems).sort(), ["LOG_LEVEL", "MAX_UPLOAD", "PREFIX", "TIMEZONE", "WARN_LIMIT"]);

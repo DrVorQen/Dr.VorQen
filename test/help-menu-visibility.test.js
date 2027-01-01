@@ -282,13 +282,13 @@ test("an only rule hides imagen from a member: menu, categories and counts", asy
   const rows = listOf((await ask(".bmenu", C, GROUP_A)).sock).rows;
   assert.equal(
     rows.find((row) => row.id === "menu:cat:ai").description,
-    getLang("plugins.buttonmenu.cat_count", 2),
-    "the ai category counts 2 commands instead of 3",
+    getLang("plugins.buttonmenu.cat_count", 3),
+    "the ai category counts 3 commands instead of 4 (ai, gemini, gpt; imagen hidden)",
   );
 
   const clicked = await click("menu:cat:ai", C, GROUP_A);
   const ids = listOf(clicked.sock).rows.map((row) => row.id);
-  assert.deepEqual(ids, ["menu:cmd:gemini", "menu:cmd:gpt"]);
+  assert.deepEqual(ids, ["menu:cmd:ai", "menu:cmd:gemini", "menu:cmd:gpt"]);
 });
 
 test("an only rule closes imagen to a group admin who is not listed too", async () => {
@@ -302,7 +302,7 @@ test("the owner and a listed member still see imagen", async () => {
   await assertSees(B, GROUP_A, legacyVisible(msg(B, GROUP_A)), "listed member");
   await assertSees(B, PRIVATE, legacyVisible(msg(B, PRIVATE)), "listed member in a private chat");
   const rows = listOf((await ask(".bmenu", B, GROUP_A)).sock).rows;
-  assert.equal(rows.find((row) => row.id === "menu:cat:ai").description, getLang("plugins.buttonmenu.cat_count", 3));
+  assert.equal(rows.find((row) => row.id === "menu:cat:ai").description, getLang("plugins.buttonmenu.cat_count", 4));
 });
 
 test("a group only rule closes the command in that group alone", async () => {

@@ -15,8 +15,7 @@ const config = require("../config");
 const DEFAULT_MODEL = "gpt-4o-mini";
 const MAX_IMAGE_BYTES = 10 * 1024 * 1024;
 const COOLDOWN_MS = 5000;
-const SYSTEM_PROMPT =
-  "You are a helpful assistant integrated into a WhatsApp bot. Keep responses concise and friendly. Answer in the language of the user's message.";
+const { SYSTEM_PROMPT } = require("../lib/ai/persona");
 
 /** Image attached to the command message, or to the message it quotes */
 async function getImage(message) {
