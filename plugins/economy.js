@@ -164,7 +164,7 @@ async function showBalance(message) {
   try {
     return await sendQuickReplies(sock, message.jid, text, buttons, {
       title: getLang("plugins.economy.title"),
-      footer: "OpenWhatsappBot",
+      footer: "DR.VORQEN",
       quoted: message.data,
       mentions,
     });

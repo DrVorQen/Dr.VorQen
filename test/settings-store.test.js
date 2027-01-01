@@ -215,8 +215,8 @@ describe("catalog invariants", () => {
       return match ? match[1].trim() : undefined;
     };
     const flagged = entries.filter((e) => e.flags.includes("default-differs")).map((e) => e.key).sort();
-    assert.deepEqual(flagged, ["AUTO_READ", "AUTO_STATUS_VIEW", "ENABLE_MESSAGE_REACTIONS", "STICKER_AUTHOR", "VPS"]);
-    const codeDefaults = { AUTO_READ: false, AUTO_STATUS_VIEW: false, ENABLE_MESSAGE_REACTIONS: false, STICKER_AUTHOR: "Bot", VPS: false };
+    assert.deepEqual(flagged, ["AUTO_READ", "AUTO_STATUS_VIEW", "ENABLE_MESSAGE_REACTIONS", "VPS"]);
+    const codeDefaults = { AUTO_READ: false, AUTO_STATUS_VIEW: false, ENABLE_MESSAGE_REACTIONS: false, VPS: false };
     for (const key of flagged) {
       assert.equal(entry(key).default, codeDefaults[key], key);
       const fromExample = entry(key).parse(exampleValue(key));
@@ -228,7 +228,7 @@ describe("catalog invariants", () => {
     const d = (key) => entry(key).default;
     assert.deepEqual(
       [d("PREFIX"), d("BOT_LANG"), d("TIMEZONE"), d("MAX_UPLOAD"), d("GEMINI_MODEL"), d("OPENAI_MODEL"), d("LOG_LEVEL"), d("BAILEYS_LOG_LVL")],
-      [".", "fr", "UTC", 230, "gemini-2.5-flash", "gpt-4o-mini", "info", "silent"],
+      [".", "en", "Asia/Colombo", 230, "gemini-flash-latest", "gpt-4o-mini", "info", "silent"],
     );
     assert.deepEqual(
       [d("AUTO_RESPONDER_MIN_DELAY"), d("AUTO_RESPONDER_MAX_DELAY"), d("AUTO_RESPONDER_TYPING_SPEED"), d("AUTO_RESPONDER_MAX_TYPING_TIME"), d("AUTO_RESPONDER_RATE_LIMIT"), d("AUTO_RESPONDER_RATE_WINDOW")],
@@ -547,7 +547,7 @@ describe("tier precedence", () => {
     });
     assert.equal(store.get("MAX_UPLOAD"), 230);
     assert.equal(store.get("LOG_LEVEL"), "info");
-    assert.equal(store.get("TIMEZONE"), "UTC");
+    assert.equal(store.get("TIMEZONE"), "Asia/Colombo");
     assert.equal(store.get("PREFIX"), ".");
     assert.equal(store.get("AUTO_RESPONDER_MIN_DELAY"), 1000);
     assert.equal(store.get("PANEL_PUBLIC_URL"), "");

@@ -6,7 +6,7 @@
  * WhatsApp sends view-once media only to devices it trusts to block screenshots (Android, even when it is
  * not the primary phone) and an empty placeholder to the others (`<unavailable type="view_once">`). Baileys 7
  * has an experimental Android mode, chosen by `browser[1]` containing "android" (UserAgent ANDROID, DeviceProps
- * ANDROID_PHONE, no webInfo). "web" keeps the historical ["Open Whatsapp Bot", "Chrome", "5.0.0"].
+ * ANDROID_PHONE, no webInfo). "web" keeps the historical ["DR.VORQEN", "Chrome", "5.0.0"].
  *
  * No network and no WhatsApp: Baileys is replaced by test/helpers/fakeBaileys.js.
  */
@@ -67,11 +67,11 @@ test("catalog: advanced enum web|android, default web, applied on restart, edita
 });
 
 test("web (default): the socket declares the historical Chrome browser", async (t) => {
-  assert.deepEqual(await browserFor(t, undefined), ["Open Whatsapp Bot", "Chrome", "5.0.0"]);
+  assert.deepEqual(await browserFor(t, undefined), ["DR.VORQEN", "Chrome", "5.0.0"]);
 });
 
 test("android: the socket declares an Android device (the condition Baileys tests)", async (t) => {
   const browser = await browserFor(t, "android");
-  assert.equal(browser[0], "Open Whatsapp Bot");
+  assert.equal(browser[0], "DR.VORQEN");
   assert.ok(browser[1].toLocaleLowerCase().includes("android"), `browser[1] = ${browser[1]}`);
 });

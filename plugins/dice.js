@@ -265,7 +265,7 @@ async function sendMenu(message) {
     {
       title: getLang("plugins.dice.title"),
       buttonLabel: getLang("plugins.dice.menu_button"),
-      footer: "OpenWhatsappBot",
+      footer: "DR.VORQEN",
       quoted: message.data,
     },
   );

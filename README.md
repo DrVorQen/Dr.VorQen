@@ -1,4 +1,13 @@
-# Open Whatsapp Bot
+# DR.VORQEN WhatsApp AI Assistant
+
+Professional WhatsApp AI assistant owned by **Pasindu Theekshana**, developed under the
+**DR.VORQEN** brand. Fork of [Starland9/OpenWhatsappBot](https://github.com/Starland9/OpenWhatsappBot)
+— original MIT license and copyright are retained; this fork adds DR.VORQEN branding,
+Asia/Colombo + Sinhala/English defaults, a unified `.ai` command (Gemini with OpenAI
+fallback, conversational memory), and an iPhone-friendly deployment guide
+([docs/DR-VORQEN-DEPLOYMENT.md](docs/DR-VORQEN-DEPLOYMENT.md)).
+
+---
 
 A powerful and modern open-source community WhatsApp bot built with **Baileys v7** featuring clean architecture, modular plugins, a web admin panel and production-ready deployment options.
 

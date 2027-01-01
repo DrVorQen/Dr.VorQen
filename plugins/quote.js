@@ -111,7 +111,7 @@ module.exports = {
       buttons,
       {
         title: getLang("plugins.quote.menu_title"),
-        footer: "OpenWhatsappBot",
+        footer: "DR.VORQEN",
         quoted: message.data,
       },
     );

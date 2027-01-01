@@ -39,7 +39,7 @@ async function sendCooldown(message, waitMs) {
     buttons,
     {
       title: getLang("plugins.daily.title"),
-      footer: "OpenWhatsappBot",
+      footer: "DR.VORQEN",
       quoted: message.data,
     },
   );

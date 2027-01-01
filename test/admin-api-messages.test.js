@@ -371,7 +371,7 @@ describe("API-12 GET /admin/api/api/usage", () => {
     await boot();
     await kit.makeKey({ name: "quiet" });
     const week = await usage();
-    assert.equal(week.timezone, "UTC");
+    assert.equal(week.timezone, "Asia/Colombo");
     assert.equal(week.from, "2026-01-09");
     assert.equal(week.to, "2026-01-15");
     assert.equal(week.keys.length, 1);

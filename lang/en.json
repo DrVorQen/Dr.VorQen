@@ -1005,7 +1005,7 @@
     },
     "menu": {
       "desc": "Show all the available commands by category",
-      "title": "MENU",
+      "title": "DR.VORQEN",
       "version": "Version",
       "prefix": "Prefix",
       "commands": "Commands",
@@ -1311,6 +1311,12 @@
       "target_private": "your private chat",
       "target_jid": "chat {0}",
       "needs_android": "⚠️ The bot is declared as a web device, and WhatsApp only sends view-once media to Android devices: nothing will be forwarded. In the admin panel, set Settings > Advanced > Device type declared to WhatsApp to android, then pair again (Pairing page)."
+    },
+    "ai": {
+      "desc": "Ask DR.VORQEN AI (Gemini/OpenAI, with memory)",
+      "example": "Usage: {0}ai <question>\nExample: {0}ai Explain phishing in simple words\n{0}ai reset — clear conversation memory",
+      "reset_done": "🖤 Conversation memory cleared.",
+      "error": "AI request failed. Please try again in a moment."
     }
   },
   "extra": {

@@ -1,0 +1,28 @@
+{
+  "plugins": {
+    "ai": {
+      "desc": "DR.VORQEN AI gen ahanna (Gemini/OpenAI, memory ekka)",
+      "example": "Usage: {0}ai <prashnaya>\nExample: {0}ai Phishing kiyanne mokakda saralawa kiyanna\n{0}ai reset — conversation memory clear karanna",
+      "reset_done": "🖤 Conversation memory clear kala.",
+      "error": "AI request eka fail una. Poddak inna, aye try karanna."
+    },
+    "menu": {
+      "desc": "Commands okkoma category widiyata pennanna",
+      "title": "DR.VORQEN",
+      "version": "Version",
+      "prefix": "Prefix",
+      "commands": "Commands",
+      "footer": "Command ekaka details walata {0}help <command> use karanna."
+    },
+    "alive": {
+      "desc": "Bot status eka balanna",
+      "title": "SYSTEM STATUS",
+      "running": "☠ *DR.VORQEN awake, watching.*"
+    }
+  },
+  "common": {
+    "not_configured": "Me feature eka thama configure karala na. Owner ta kiyanna.",
+    "cooldown": "Poddak inna, {0}s walin aye try karanna.",
+    "error": "Waraddak una. Aye try karanna."
+  }
+}

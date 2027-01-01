@@ -175,11 +175,11 @@ describe("values shipped in the example", () => {
     }
   });
 
-  test("the five default-differs keys keep their example value, which differs from the code default (U19)", () => {
+  test("the default-differs keys keep their example value, which differs from the code default (U19)", () => {
     const keys = entries.filter((e) => e.flags.includes("default-differs"));
     assert.deepEqual(
       keys.map((e) => e.key).sort(),
-      ["AUTO_READ", "AUTO_STATUS_VIEW", "ENABLE_MESSAGE_REACTIONS", "STICKER_AUTHOR", "VPS"],
+      ["AUTO_READ", "AUTO_STATUS_VIEW", "ENABLE_MESSAGE_REACTIONS", "VPS"],
     );
     for (const entry of keys) {
       assert.ok(activeNames.has(entry.env), `${entry.env} stays set in the example`);
